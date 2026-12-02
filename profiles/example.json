@@ -1,0 +1,8 @@
+{
+  "_note": "Example only. Copy to profiles/<your-hostname-lowercase>.json to give monitors stable numbers. rect = [left, top, width, height] in physical pixels of the virtual desktop; left/top may be negative for monitors left of or above the primary one. Keys starting with _ are ignored. Without a profile hands numbers monitors left to right.",
+  "monitors": [
+    {"id": 1, "rect": [-1080, 0, 1080, 1920]},
+    {"id": 2, "rect": [0, 0, 1920, 1080]},
+    {"id": 3, "rect": [1920, 0, 1920, 1080]}
+  ]
+}

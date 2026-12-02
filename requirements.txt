@@ -1,0 +1,6 @@
+uiautomation
+pywin32
+psutil
+mss
+Pillow
+comtypes

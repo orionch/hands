@@ -1,0 +1,10 @@
+{
+  "_note": "Copy to config.json (next to hands.py, or in the hands state dir). Every key is optional; a list given here REPLACES the built-in default list. Words with non-ASCII letters match as substrings, so you may add labels in your own language.",
+  "danger_words": ["delete", "remove", "send", "submit", "pay", "purchase", "buy", "format", "overwrite", "erase", "reset", "uninstall", "discard", "wipe", "transfer", "permanently"],
+  "generic_confirm": ["yes", "ok", "confirm", "continue", "proceed", "don't save"],
+  "external_ok_exe": ["notepad.exe", "calc.exe", "mspaint.exe"],
+  "external_deny_exe": ["keepass.exe", "keepassxc.exe", "1password.exe", "bitwarden.exe", "lastpass.exe", "dashlane.exe", "outlook.exe", "thunderbird.exe", "slack.exe", "discord.exe", "whatsapp.exe", "telegram.exe", "signal.exe"],
+  "external_deny_title": ["password", "sign in", "log in", "login", "banking", "payment", "checkout", "paypal", "credit card", "wallet", "gmail", "inbox", "sudo", "administrator:"],
+  "log_labels": false,
+  "invoke_timeout": 3
+}
